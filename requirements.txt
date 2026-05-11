@@ -19,7 +19,7 @@ azure-mgmt-resource==24.0.0
 azure-mgmt-subscription==3.1.1
 bcrypt==4.3.*
 boto3==1.40.*
-cryptography==45.0.*
+cryptography==48.0.*
 Flask-Babel==4.0.*
 Flask-Compress==1.*
 Flask-Login==0.*
@@ -39,7 +39,7 @@ jsonformatter~=0.3.4
 keyring==25.*
 ldap3==2.*
 libgravatar==1.0.*
-paramiko==3.5.1
+paramiko==5.0.0
 passlib==1.*
 psutil==7.0.*
 psycopg[c]==3.2.10
@@ -54,7 +54,7 @@ sqlparse==0.*
 sshtunnel==0.*
 typer[all]==0.17.*
 urllib3==1.26.*; python_version <= '3.9'
-urllib3==2.5.*;  python_version > '3.9'
+urllib3==2.7.*;  python_version > '3.9'
 user-agents==2.2.0
 Werkzeug==3.1.*
 WTForms==3.1.*; python_version <= '3.9'
